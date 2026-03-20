@@ -156,14 +156,4 @@ WHAT I FOUND HARD
 - The manual regression formula (slope from scratch) - I looked up
   the formula but typed it myself to understand each part
 
-
---------------------------------------------------------------------
-SUBMISSION
---------------------------------------------------------------------
-
-Both notebooks are saved with outputs (I ran all cells before saving).
-
-GitHub repository: push both .ipynb files to /week4/day21/ folder
-and submit the link on LMS.
-
 --------------------------------------------------------------------
